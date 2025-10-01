@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2705215ac5b84b70bacc50632be6e391, type: 3}
+  m_Name: TMP Settings
+  m_EditorClassIdentifier: 
+  m_enableWordWrapping: 1
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  m_enableTintAllSprites: 0
+  m_enableParseEscapeCharacters: 1
+  m_EnableRaycastTarget: 1
+  m_GetFontFeaturesAtRuntime: 1
+  m_missingGlyphCharacter: 0
+  m_warningsDisabled: 0
+  m_defaultFontAsset: {fileID: 11400000, guid: a95c537e8428f2d4588ea2dee4f093b0, type: 2}
+  m_defaultFontAssetPath: Fonts & Materials/
+  m_defaultFontSize: 36
+  m_defaultAutoSizeMinRatio: 0.5
+  m_defaultAutoSizeMaxRatio: 2
+  m_defaultTextMeshProTextContainerSize: {x: 20, y: 5}
+  m_defaultTextMeshProUITextContainerSize: {x: 200, y: 50}
+  m_autoSizeTextContainer: 0
+  m_IsTextObjectScaleStatic: 0
+  m_fallbackFontAssets:
+  - {fileID: 11400000, guid: 80d2b37f999ff034aa6d07adfddad30e, type: 2}
+  - {fileID: 11400000, guid: 30a9ae1814cfdc54582117f1379ab11b, type: 2}
+  - {fileID: 11400000, guid: f0cf526be6017d645bfb63c68c202e41, type: 2}
+  - {fileID: 11400000, guid: 57a543275cc782744a47b0bc572d7e7a, type: 2}
+  - {fileID: 11400000, guid: 2e679901564ebff419c352afbbd46b39, type: 2}
+  - {fileID: 11400000, guid: 9e3d7c88de468d34e8c26885089f5e49, type: 2}
+  - {fileID: 11400000, guid: 73846caad2d5eb34282ba7a1f893d766, type: 2}
+  - {fileID: 11400000, guid: 476d48196481d4d4b8f46e5b7e51f5b5, type: 2}
+  - {fileID: 11400000, guid: 7ea26a30671598644a06f7498ba745a9, type: 2}
+  - {fileID: 11400000, guid: c25e638a6a9e1f3488219f9cef1ef913, type: 2}
+  - {fileID: 11400000, guid: 6e7416d0e0b34454b828bebe6aba54cc, type: 2}
+  - {fileID: 11400000, guid: ac84daa1b22b022469b674e080eea48f, type: 2}
+  m_matchMaterialPreset: 1
+  m_defaultSpriteAsset: {fileID: 11400000, guid: c41005c129ba4d66911b75229fd70b45, type: 2}
+  m_defaultSpriteAssetPath: Sprite Assets/
+  m_enableEmojiSupport: 1
+  m_MissingCharacterSpriteUnicode: 0
+  m_defaultColorGradientPresetsPath: Color Gradient Presets/
+  m_defaultStyleSheet: {fileID: 11400000, guid: f952c082cb03451daed3ee968ac6c63e, type: 2}
+  m_StyleSheetsResourcePath: 
+  m_leadingCharacters: {fileID: 4900000, guid: d82c1b31c7e74239bff1220585707d2b, type: 3}
+  m_followingCharacters: {fileID: 4900000, guid: fade42e8bc714b018fac513c043d323b, type: 3}
+  m_UseModernHangulLineBreakingRules: 0
